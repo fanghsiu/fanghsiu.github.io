@@ -1,6 +1,7 @@
 import { defineValaxyConfig } from "valaxy"
 import { UserThemeConfig } from "valaxy-theme-yun"
 
+import { addonGirls } from 'valaxy-addon-girls'
 import { addonWaline } from "valaxy-addon-waline/index.js"
 import { addonLightGallery } from "valaxy-addon-lightgallery"
 
@@ -22,6 +23,7 @@ export default defineValaxyConfig<UserThemeConfig>({
   unocss: { safelist },
 
   addons: [
+    addonGirls(),
     addonWaline({
       serverURL: "https://waline.fanghsiu.cn"
     }),

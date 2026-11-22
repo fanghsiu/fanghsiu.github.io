@@ -16,13 +16,14 @@
   },
   "dependencies": {
     "valaxy": "^1.5.0",
-    "valaxy-theme-yun": "^1.5.0",
-    "vue-router": "^5.2.0"
+    "valaxy-theme-yun": "^1.5.0"
   },
   "devDependencies": {
     "typescript": "^5.9.3",
+    "valaxy-addon-girls": "^0.1.0",
     "valaxy-addon-lightgallery": "^0.0.4",
-    "valaxy-addon-waline": "^0.2.1"
+    "valaxy-addon-waline": "^0.2.1",
+    "vue-router": "^5.2.0"
   },
   "allowScripts": {
     "@parcel/watcher@2.6.0": true,
