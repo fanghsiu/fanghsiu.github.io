@@ -15,8 +15,8 @@
     "new": "valaxy new"
   },
   "dependencies": {
-    "valaxy": "^1.5.0",
-    "valaxy-theme-yun": "^1.5.0"
+    "valaxy": "^1.6.0",
+    "valaxy-theme-yun": "^1.6.0"
   },
   "devDependencies": {
     "typescript": "^5.9.3",
